@@ -1,0 +1,19 @@
+# flagged-gaming-moderation-rollout
+
+> A typed Node service that gates player asset moderation and schedules staged rollout steps.
+
+## What this repository proves
+
+User outcome: A small typed decision service for gating player-generated assets and scheduling cutover steps.
+Use case: gaming-feature-rollout
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `new InfraiClient(key)`
+
+Infrai capabilities used: flags.is_enabled, flags.get_value, cron.create
+Runnable entry points: `src/main.ts`
+Verification sources: `src/rollout_test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
